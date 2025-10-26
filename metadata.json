@@ -1,0 +1,5 @@
+{
+  "name": "Elegant Auth Form",
+  "description": "A visually appealing login and registration form with a simulated backend using browser localStorage. Features a sleek gradient design and responsive layout.",
+  "requestFramePermissions": []
+}
