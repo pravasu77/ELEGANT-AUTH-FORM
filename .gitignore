@@ -1,7 +1,3 @@
-# .gitignore file
-
-# Dependencies
-node_modules
-
-# Environment variables
+node_modules/
 .env
+.DS_Store
